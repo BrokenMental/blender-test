@@ -1,10 +1,12 @@
 # Blender 학습 진도 (TODO)
 
+[학습 안내와 3교시 실습](README.md)
+
 ## 현재 상태
 
 - **현재 단계**: 3교시 진행 중 (`Mirror` + `Subdivision Surface` + `Shade Smooth` 적용 완료, 다음 시간 캐릭터 베이스 빚기 실습 예정)
 - **최종 목표**: Blender 오리지널 캐릭터 모델링·리깅 → Unity VRM 변환 및 세팅
-- **최근 기록**: [todo_log_2026-12-02.md](./todo_logs/todo_log_2026-12-02.md)
+- **최근 실습 기록**: [3교시 대칭 모델링 준비](./todo_logs/todo_log_2026-12-02.md)
 
 ## 커리큘럼 체크리스트
 
@@ -18,5 +20,7 @@
 - [ ] **7교시**: Unity(`UniVRM`) 변환, 물리/표정 세팅 및 VRM 추출
 
 ## 상세 작업 기록
+
+[2026-12-13 학습 안내 작성](todo_logs/todo_log_2026-12-13.md#blender-readme)
 
 [2026-12-13 공통 지침과 TODO 점검](todo_logs/todo_log_2026-12-13.md#project-guidance-review)
