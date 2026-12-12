@@ -16,3 +16,7 @@
 - [ ] **5교시**: `UV Editing` 및 텍스처 페인팅 / 셰이딩 기초
 - [ ] **6교시**: 리깅(`Armature`), `Weight Paint`, 표정(`Shape Keys`) 제작
 - [ ] **7교시**: Unity(`UniVRM`) 변환, 물리/표정 세팅 및 VRM 추출
+
+## 상세 작업 기록
+
+[2026-12-13 공통 지침과 TODO 점검](todo_logs/todo_log_2026-12-13.md#project-guidance-review)
