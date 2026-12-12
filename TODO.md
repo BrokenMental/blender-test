@@ -21,6 +21,8 @@
 
 ## 상세 작업 기록
 
+[푸시와 자동 배포 지침 정비](todo_logs/todo_log_2026-12-13.md#push-deployment-guidance)
+
 [2026-12-13 학습 안내 작성](todo_logs/todo_log_2026-12-13.md#blender-readme)
 
 [2026-12-13 공통 지침과 TODO 점검](todo_logs/todo_log_2026-12-13.md#project-guidance-review)
