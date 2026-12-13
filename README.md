@@ -3,10 +3,12 @@
 의자 하나를 만드는 연습에서 시작해 나만의 캐릭터를 모델링하고, 표정과 움직임을 더해 Unity에서 VRM 아바타로 내보내는 학습 프로젝트입니다. Blender를 처음 쓰는 사람을 위해 화면에서 찾을 메뉴와 도구는 영어로, 사용 목적은 한국어로 적습니다.
 
 <p align="center">
-  <img src="docs/readme/preview.png" alt="2교시 의자의 좌판과 등받이" width="580">
+  <a href="docs/readme/front.png"><img src="docs/readme/front.png" width="250" alt="의자 정면"></a>
+  <a href="docs/readme/preview.png"><img src="docs/readme/preview.png" width="250" alt="좌판과 등받이"></a>
+  <a href="docs/readme/rear.png"><img src="docs/readme/rear.png" width="250" alt="의자 뒷면"></a>
 </p>
 
-2교시 실습 파일인 chair.blend를 렌더링한 결과입니다. 옆에서 보면 좌판에서 등받이와 다리로 이어지는 형태가 보입니다.
+2교시 실습 파일 chair.blend를 정면, 앞쪽 대각선, 뒤쪽 위에서 렌더링했습니다. 좌판과 다리가 이어지는 부분을 비교해 보세요.
 
 ## 실습 이어가기
 
