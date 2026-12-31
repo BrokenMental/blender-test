@@ -37,3 +37,9 @@
 - [TODO.md](TODO.md)에서 교시별 진도와 다음 실습을 확인합니다.
 - [날짜별 기록](todo_logs/)에서 실습 과정과 확인한 결과를 다시 찾아볼 수 있습니다.
 - [agents.md](agents.md)에 수업 진행 방식과 영어 UI 표기 기준을 정리했습니다.
+
+## 반복 실행과 디스크 사용량
+
+1. 개발 전과 검증 직전에 저장소 전체와 `docs/`의 파일 수와 바이트 합계를 기록한다. 숨김 파일을 포함하고 `.git`과 링크는 제외한다. 공유 캐시와 가상 디스크는 별도로 표시한다.
+2. 저장소 루트에서 `& 'C:\Program Files\Blender Foundation\Blender 5.3\blender.exe' --background --factory-startup --disable-autoexec chair.blend --python-exit-code 1 --python-expr "import bpy; assert len(bpy.context.scene.objects); print('OBJECTS',len(bpy.context.scene.objects))"` 명령을 같은 조건으로 두 번 실행한다. 각 실행 후 같은 범위를 측정하고 새 경로가 계속 생기는지 확인한다. 다른 작업이 파일을 생성한다면 해당 출력도 따로 측정한다.
+3. 장면 저장 없이 읽기만 한다. 렌더나 내보내기를 변경했다면 별도 출력 폴더를 지정하고 원본과 비교한다. 정리 전후 수치와 보존 이유, 재검증 결과는 날짜별 작업 로그에 남긴다.
