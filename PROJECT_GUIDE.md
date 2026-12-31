@@ -20,3 +20,7 @@
 - **5교시**: `UV Editing` 및 텍스처 페인팅 / 셰이딩 기초
 - **6교시**: 리깅(`Armature` / `Bone`), `Weight Paint` 및 표정(`Shape Keys`) 제작
 - **7교시**: `FBX`/`GLB` 내보내기 → Unity(`UniVRM`) 세팅(`MToon`, `SpringBone`, 표정 매핑) 및 VRM 추출
+
+## 도구 활용 예시
+
+Blender 애드온과 메시 검사 도구를 실습 보조에 활용한다. 학습자가 직접 따라 할 수 있도록 기본 조작 순서와 대칭·법선 확인 방법을 함께 설명한다.
