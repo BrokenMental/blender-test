@@ -24,7 +24,7 @@
 
 ## 커리큘럼 체크리스트
 
-- [ ] **사전 검토 · 캐릭터 베이스 실습** — 다음 실습에서 [character-3d](https://github.com/BrokenMental/dev-root-base/blob/29a0c31ec88c0cc62e22c02c614a31eba300554a/dev-knowledge-base/production-tools.md#모델링과-영상-비교-참고-자료)의 윤곽 비교만 가져와 직접 만든 베이스를 같은 거리로 회전한다. 정면과 옆면의 턱선을 확인하고 수정한 한 부위가 사선에서도 자연스러운지 본다. 셰이딩 수업에서는 [재질 검사](https://github.com/BrokenMental/dev-root-base/blob/29a0c31ec88c0cc62e22c02c614a31eba300554a/dev-knowledge-base/docs/knowledge/visual-development.md#재질의-색과-반사-구분)로 색과 반사를 분리한다. [검토 기록](todo_logs/todo_log_2027-01-02.md#개발-도구-사전-검토-항목-추가)
+- [ ] **캐릭터 베이스 실습** — 직접 만든 베이스를 같은 거리에서 회전해 정면과 옆면의 턱선을 원화와 대조한다. 한 부위만 고친 뒤 사선에서도 자연스러운지 확인한다. 셰이딩 실습에서는 광원만 옮겨 고정된 색과 반사를 구분한다. [검토 기준](todo_logs/todo_log_2027-01-02.md#이전-사전-링크와-검수-기준-분리)
 - [ ] **사전 검토 · 팔꿈치와 어깨의 부피** — 6교시 리깅에서 팔꿈치를 굽히고 어깨를 든 자세를 저장한다. Weight Paint만 고친 뒤에도 눌리면 보조 뼈를 시험한다. 같은 구도로 관절 양옆의 윤곽과 VRM 재생 결과를 비교한다. [검토 기록](todo_logs/todo_log_2027-01-02.md#팔꿈치와-어깨의-부피)
 - [ ] **사전 검토 · 6교시 손목 리깅과 VRM 출력** — 6교시 리깅에서 [전완 회전](https://github.com/BrokenMental/dev-root-base/blob/5984f1c0edb49da5a7077149fac3b76b36346985/dev-knowledge-base/docs/knowledge/visual-development.md#손목-비틀림-분산)을 참고해 손바닥을 위아래로 돌려 본다. 손목이 가늘어지면 보조 뼈와 Weight Paint를 조정하고 같은 각도에서 손목 단면을 비교한다. VRM 출력 수업 때 재생기에서도 같은 자세가 유지되는지 본다. 내보내기 전후의 손목 회전축을 같은 자세에서 비교한다. [검토 기록](todo_logs/todo_log_2027-01-02.md#6교시-손목-리깅과-vrm-출력) [대체 근거](todo_logs/todo_log_2027-01-02.md#외부-스킬-후보를-기존-검수로-대체)
 
