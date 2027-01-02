@@ -24,6 +24,8 @@
 
 ## 커리큘럼 체크리스트
 
+- [ ] **사전 검토 · 캐릭터 베이스 실습** — 다음 실습에서 [character-3d](https://github.com/BrokenMental/dev-root-base/blob/29a0c31ec88c0cc62e22c02c614a31eba300554a/dev-knowledge-base/production-tools.md#모델링과-영상-비교-참고-자료)의 윤곽 비교만 가져와 직접 만든 베이스를 같은 거리로 회전한다. 정면과 옆면의 턱선을 확인하고 수정한 한 부위가 사선에서도 자연스러운지 본다. 셰이딩 수업에서는 [재질 검사](https://github.com/BrokenMental/dev-root-base/blob/29a0c31ec88c0cc62e22c02c614a31eba300554a/dev-knowledge-base/docs/knowledge/visual-development.md#재질의-색과-반사-구분)로 색과 반사를 분리한다. [검토 기록](todo_logs/todo_log_2027-01-02.md#개발-도구-사전-검토-항목-추가)
+
 - [x] **0교시**: 전체 로드맵 이해 및 환경 구축
 - [x] **1교시**: 블렌더 화면 조작(휠 회전/이동/확대) 및 기본 단축키 3대장(`G`: 이동, `R`: 회전, `S`: 크기) 익히기
 - [x] **2교시**: `Edit Mode` 기초 및 핵심 편집 단축키로 간단한 소품 만들기 (`chair.blend` 완성)
